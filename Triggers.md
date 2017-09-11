@@ -16,9 +16,9 @@ If you want, say a `iron_block` to be a trigger, just add `minecraft:iron_block`
 
 To assign a trigger to a block, you must have the **pbq.admin** permission. Right click the block you want to set as trigger using an **ARROW**, while sneaking. You'll receive a message asking for what you want to do (newquest | delete). Type the option in the chat to procced:
 
-    * `newquest`: assigns a new quest to this block. It will ask you for the **line** and **id** of the quest, you can find them on your config (take a look [here](https://github.com/Eufranio/PixelBuilt-Quests/wiki/Making-Quests) if you still don't know what's your id and line). If everything is correct, the selected quest will be assigned to the block location, and it will run when a player walks over the location.
+* `newquest`: assigns a new quest to this block. It will ask you for the **line** and **id** of the quest, you can find them on your config (take a look [here](https://github.com/Eufranio/PixelBuilt-Quests/wiki/Making-Quests) if you still don't know what's your id and line). If everything is correct, the selected quest will be assigned to the block location, and it will run when a player walks over the location.
 
-    * `delete`: as the command says, deletes the quest assigned to this block from the database.
+* `delete`: as the command says, deletes the quest assigned to this block from the database.
 
 ## Entity Triggers:
 See [Creating NPCs](https://github.com/Eufranio/PixelBuilt-Quests/wiki/Creating-NPCs)
