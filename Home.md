@@ -1,7 +1,7 @@
 Welcome to the PixelBuilt-Quests wiki! The main plugin features are listed here, click them to go to their respective page!
 
 * [Create Quests for your server with a lot of customization options](https://github.com/Eufranio/PixelBuilt-Quests/wiki/Making-Quests)
-* Create NPCs and optionally assign quests to them
+* [Create NPCs and optionally assign quests to them](https://github.com/Eufranio/PixelBuilt-Quests/wiki/Creating-NPCs)
 * Create triggers based on blocks or entities
 * Supports costs for quests
 * Deny players with a NPC conversation running from moving
