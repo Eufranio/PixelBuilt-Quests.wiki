@@ -1,15 +1,15 @@
 Welcome to the PixelBuilt-Quests wiki! The main plugin features are listed here, click them to go to their respective page!
 
-    Create Quests for your server with a lot of customization options
-    Create NPCs and optionally assign quests to them
-    Create triggers based on blocks or entities
-    Supports costs for quests
-    Deny players with a NPC conversation running from moving
-    Allow running quests based on the player’s progress level
-    Add progress levels to the player once he completes certain quests
-    Teleport the player to a specific location once he completed the quest
-    Run a conversation with configurable messages and time between them on quests
-    Run console commands once a player completes a certain quest
-    Per-line progress level: you can create different quest lines that will hold different quests and progress respectively
-    Many chat-based settings, so you don’t have to touch data directly
-    Supports player placeholders on message and commands
+* Create Quests for your server with a lot of customization options
+* Create NPCs and optionally assign quests to them
+* Create triggers based on blocks or entities
+* Supports costs for quests
+* Deny players with a NPC conversation running from moving
+* Allow running quests based on the player’s progress level
+* Add progress levels to the player once he completes certain quests
+* Teleport the player to a specific location once he completed the quest
+* Run a conversation with configurable messages and time between them on quests
+* Run console commands once a player completes a certain quest
+* Per-line progress level: you can create different quest lines that will hold different quests and progress respectively
+* Many chat-based settings, so you don’t have to touch data directly
+* Supports player placeholders on message and commands
