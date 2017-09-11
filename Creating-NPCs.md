@@ -6,7 +6,7 @@ Note that NPCs have no movement, no AI and no gravity, so it's frozen and won't 
 
 * Right click the NPC you just created using an **ARROW**, while sneaking. You'll receive a message asking for what you want to do (newquest | rename | delete) Type the option in the chat to procced:
 
-    * **neequest**: assigns a new quest to this NPC. It will ask you for the **line** and **id** of the quest, you can find them on your config (take a look [here](https://github.com/Eufranio/PixelBuilt-Quests/wiki/Making-Quests) if you still don't know what's your id and line). If everything is correct, the selected quest will be assigned to the NPC, and it will run when a player interacts with the NPC.
+    * **newquest**: assigns a new quest to this NPC. It will ask you for the **line** and **id** of the quest, you can find them on your config (take a look [here](https://github.com/Eufranio/PixelBuilt-Quests/wiki/Making-Quests) if you still don't know what's your id and line). If everything is correct, the selected quest will be assigned to the NPC, and it will run when a player interacts with the NPC.
 
 
     * **rename**: changes the name of the NPC. It will ask you for a name, type in in the chat. Color codes/formats are supported.
