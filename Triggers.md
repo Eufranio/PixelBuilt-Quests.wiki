@@ -1,6 +1,6 @@
 Triggers are things that, basically, **trigger**. They trigger the execution of a quest, and they can be either a block or a  entity.
 
-* Block Triggers:
+## Block Triggers:
 Block Triggers run their assigned quest to the player when he walks over the block location. Block Triggers can be bound to any location or blocks, but for performance purposes, the trigger blocks should be defined on your config, see:
 
 ```
@@ -20,5 +20,5 @@ To assign a trigger to a block, you must have the **pbq.admin** permission. Righ
 
     * `delete`: as the command says, deletes the quest assigned to this block from the database.
 
-* Entity Triggers:
+## Entity Triggers:
 See [Creating NPCs](https://github.com/Eufranio/PixelBuilt-Quests/wiki/Creating-NPCs)
