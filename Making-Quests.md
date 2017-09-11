@@ -46,14 +46,7 @@ quests {
 
 * `progressAfter: 2`: this is the progress level that the plugin will SET to the player's progress to, once he completed the quest. This is **NOT** add, use exact values here.
 
-* ```
-teleportTo {
-        x: 1000
-        y: 64
-        z: 1000
-        world="world"
-      }
-```: this is the location that the player should be teleported once he completed the quest.
+* `teleportTo { }`: this is the location that the player should be teleported once he completed the quest.
 
 * `timeBetweenMessages: 1`: this is the time between every message sent on the conversation, in SECONDS.
 
