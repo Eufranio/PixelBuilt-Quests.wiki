@@ -14,3 +14,7 @@ Welcome to the PixelBuilt-Quests wiki! The main plugin features are listed here,
 * Per-line progress level: you can create different quest lines that will hold different quests and progress respectively [(see Quests)](https://github.com/Eufranio/PixelBuilt-Quests/wiki/Making-Quests)
 * Many chat-based settings, so you don’t have to touch data directly 
 * Supports player placeholders on message and commands [(see Quests)](https://github.com/Eufranio/PixelBuilt-Quests/wiki/Making-Quests)
+
+![donate](http://www.cdpl.org/wp-content/uploads/2013/10/Paypal-Donate-Button.png)
+
+If you like the plugin and would like to support me, you can do it via my paypal: **frani@magitechserver.com**
