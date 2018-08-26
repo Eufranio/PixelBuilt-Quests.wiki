@@ -4,7 +4,7 @@ PixelBuilt-Quests comes with a included NPC creator, quick and easy to use. In o
 
 Note that NPCs have no movement, no AI and no gravity, so it's frozen and won't work to gameplay!
 
-* Right click the NPC you just created using the quest settings item (defined on your config, arrow by default), while sneaking. You'll receive a message asking for what you want to do (newquest | rename | delete) Type the option in the chat to procced:
+* **Left** click the NPC you just created using the quest settings item (defined on your config, arrow by default), while sneaking. You'll receive a message asking for what you want to do (newquest | rename | delete) Type the option in the chat to procced:
 
     * **newquest**: assigns a new quest to this NPC. It will ask you for the **line** and **id** of the quest, you can find them on your config (take a look [here](https://github.com/Eufranio/PixelBuilt-Quests/wiki/Making-Quests) if you still don't know what's your id and line). If everything is correct, the selected quest will be assigned to the NPC, and it will run when a player interacts with the NPC.
 
