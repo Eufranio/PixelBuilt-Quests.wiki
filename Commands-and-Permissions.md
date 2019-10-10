@@ -17,5 +17,5 @@ Assigns a quest with the supplied ID and line to the clicked entity or block (if
 Deletes the Quest assigned from a block or from the clicked NPC 
 
 ### Permissions
-**pbq.run**: needed for players to run Quests
-**pbq.admin**: with it admins are able to identify blocks/NPCs that have no quest assigned (by walking on/right clicking them)
+* **pbq.run**: needed for players to run Quests
+* **pbq.admin**: with it admins are able to identify blocks/NPCs that have no quest assigned (by walking on/right clicking them)
