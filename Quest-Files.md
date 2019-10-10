@@ -1,3 +1,5 @@
+Quest Files are the files that store what each Quest should do. They are **not** tied to a NPC/block, they just describe the behavior of a quest. To add new quests, follow the syntax of the default file, and copy it to a new file in the `quests` folder. The name of the file must be the **numerical** ID (like `0.conf`). After creating the file and pasting the syntax, make sure to set the correct ID in the file and edit it as you want. Add it to the game by reloading the plugin or restarting the server.
+
 ### Contents of a Quest File
 * `executorType=pbq:default": the quest executor to use. Keep this if you're not using plugins that add new Quest Executors.
 * `denyMovement=true`: states if this Quest should stop players from moving while the messages are displayed.
