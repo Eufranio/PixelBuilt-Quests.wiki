@@ -1,7 +1,7 @@
 ### Commands
 * /pbq ~ `pbq.command.main`
 Displays some basic info about all the commands
-* /pbq resetOneTime <quest line> [<player>] ~ `pbq.command.reset`
+* `/pbq resetOneTime <quest line> [<player>]` ~ `pbq.command.reset`
 This command resets the `oneTime` status of all Quests of the specified quest line for you, or the specified player
 * /pbq spawn <entity> ~ `pbq.command.spawn`
 Spawns an entity of the specified type with NPC properties (no movement, AI, fall, etc)
