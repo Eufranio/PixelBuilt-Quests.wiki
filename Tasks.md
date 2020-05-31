@@ -1,6 +1,6 @@
 Tasks, as explained before, are the requirements to complete quests. PBQ comes with several useful tasks that you can use, and will be explained below.
 
-### Cost
+### Cost (`pbq:cost`)
 Cost task. Available only if an economy plugin is loaded.
 ```
 {
@@ -9,7 +9,7 @@ Cost task. Available only if an economy plugin is loaded.
 }
 ```
 
-### Item
+### Item (`pbq:item`)
 Simple item task. For advanced item requirements, see [ByteItem](https://github.com/Eufranio/PixelBuilt-Quests/wiki/Tasks#byteitem).
 ```
 {
@@ -19,7 +19,7 @@ Simple item task. For advanced item requirements, see [ByteItem](https://github.
 }
 ```
 
-### Kill
+### Kill (`pbq:kill`)
 Kill a certain quantity of entities. If mode = 1, it will require you to kill specific entities (with the specified ID). If mode = 2, it will ignore the type and count any entity killed.
 ```
 {
@@ -31,7 +31,7 @@ Kill a certain quantity of entities. If mode = 1, it will require you to kill sp
 }
 ```
 
-### Permission
+### Permission (`pbq:permission`)
 Permission requirement for players. %line% and %id% are replaced when checking.
 ```
 {
@@ -40,7 +40,7 @@ Permission requirement for players. %line% and %id% are replaced when checking.
 }
 ```
 
-### Progress
+### Progress (`pbq:progress_required`)
 Progress requirement **on the quest's quest line**. The mode defines if it should require a minimum progress, exact or maximum progress on the quest line.
 ```
 {
@@ -52,7 +52,7 @@ Progress requirement **on the quest's quest line**. The mode defines if it shoul
 }
 ```
 
-### Visit
+### Visit (`pbq:visit`)
 Visit location task. This task gets completed when the player visits the specified location in the world (around the radius). **Setting radius to a high value might cause a lot of checks, resulting in lag.**
 ```
 {
@@ -62,7 +62,7 @@ Visit location task. This task gets completed when the player visits the specifi
 }
 ```
 
-### ByteItem
+### ByteItem (`pbq:byteitem`)
 Advanced Item task, supporting [ByteItems](https://ore.spongepowered.org/RandomByte/ByteItems) items. 
 ```
 {
