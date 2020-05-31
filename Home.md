@@ -10,10 +10,10 @@ When loading the plugin for the first time, it should generate the `tasks`, `que
 All those folders contain cataloged files, which means that they represent all the content that is available on PBQ, from the base plugin AND all addons. So, all files inside `tasks` are valid tasks for quests, all files in `rewards` are valid rewards and so on. The name of the file represents its **ID**, the name that you should use when using those tasks/rewards in quests.
 
 * **Task Files**
-The **Task Files** are in the `tasks` folder named with their ID, like `cost.conf`. They are the requirements to complete a Quest. Each Task has (or may have) options such as an item or a cost amount, for example.
+The **Task Files** are in the `tasks` folder named with their ID, like `cost.conf`. They are the requirements to complete a Quest. Each Task has (or may have) options such as an item or a cost amount, for example. [See the default tasks.](https://github.com/Eufranio/PixelBuilt-Quests/wiki/Tasks)
 
 * **Reward Files**
-The **Reward Files** are in the `rewards` folder named with their ID, and are the available rewards that you can add to quests, like a command execution or an item.
+The **Reward Files** are in the `rewards` folder named with their ID, and are the available rewards that you can add to quests, like a command execution or an item. [See the default rewards.](https://github.com/Eufranio/PixelBuilt-Quests/wiki/Rewards)
 
 * **Quest Files**
 Quest files are in the `quests` folder named with their ID, that should be **numeric**, like `0.conf`. They are the main part of the PBQ configuration, see how to configure them in [Quest Files](https://github.com/Eufranio/PixelBuilt-Quests/wiki/Quest-Files). Quests are tied to **Quest Lines**, which are explained below.
