@@ -1,4 +1,6 @@
-Triggers are what runs the quests for players, and they can be tied to a block or entity, and be triggered on walk, right click, or left click. Triggers have also the option to cancel (or not) the action that triggered it, a right click for example.
+Triggers are what runs the quests for players, and they can be tied to a block or entity, and be triggered on walk, right click, or left click. Triggers have also the option to cancel (or not) the action that triggered it, a right click for example. You can view all current triggers and TP/delete them by using `/pbq triggers`:
+
+![](https://cdn.discordapp.com/attachments/539158408868266032/716731351839277156/unknown.png)
 
 ### Event Types
 Event types are what kind of event the Trigger should listen to. They can be **WALK, CLICK, RIGHT_CLICK, LEFT_CLICK or NPC**. **CLICK** refers to both right and left clicks. 
