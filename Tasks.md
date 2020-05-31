@@ -10,7 +10,7 @@ Cost task. Available only if an economy plugin is loaded.
 ```
 
 ### Item
-Simple item task. For advanced item requirements, see ByteItem.
+Simple item task. For advanced item requirements, see [ByteItem](https://github.com/Eufranio/PixelBuilt-Quests/wiki/Tasks#byteitem).
 ```
 {
     amount=1
